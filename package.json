@@ -1,0 +1,13 @@
+{
+  "name": "sakucatat-web",
+  "version": "2.1.0",
+  "description": "SakuCatat - Multi-user Personal Finance & Expense Tracker PWA/Web App",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node tests/api.test.js && node tests/remote.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
